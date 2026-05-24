@@ -141,13 +141,4 @@ Copy this hex code to `program.hex` to run the optimized dot product using SIMD 
    =========================================
    ```
 
----
 
-## 📌 Resume / CV Bullet Points
-
-Here is how you can present this project on your resume/CV to demonstrate hardware engineering expertise:
-
-* **Designed and verified a custom 16-bit AI-Accelerated RISC Processor** in Verilog HDL, targeting FPGA architectures for neural network edge inference workloads.
-* **Developed dual-lane SIMD MAC2 execution unit** performing dual parallel 8-bit operations per clock cycle, doubling throughput for matrix-matrix and matrix-vector operations.
-* **Implemented custom Zero-Overhead Hardware Loop (REP)** logic in the Program Counter, reducing control flow branch overhead to zero and achieving a **6.4x overall execution speedup** (reduced dot-product computation from 51 to 8 cycles).
-* **Validated processor logic using Vivado Behavioral Simulator** with cycle-accurate testbenches, verifying register file data-integrity, accumulator writebacks, and zero-latency combinational ReLU execution.
