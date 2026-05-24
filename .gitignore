@@ -1,0 +1,18 @@
+# Vivado temporary and log files
+*.log
+*.jou
+.Xil/
+MAC_16.cache/
+MAC_16.hw/
+MAC_16.ip_user_files/
+MAC_16.gen/
+
+# Ignore all simulation run outputs but preserve program/data hex configurations
+MAC_16.sim/*
+!MAC_16.sim/sim_1/
+MAC_16.sim/sim_1/*
+!MAC_16.sim/sim_1/behav/
+MAC_16.sim/sim_1/behav/*
+!MAC_16.sim/sim_1/behav/xsim/
+MAC_16.sim/sim_1/behav/xsim/*
+!MAC_16.sim/sim_1/behav/xsim/*.hex
